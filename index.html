@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ग्राम विकास पोर्टल - सूर्यापुरा ग्राम पंचायत</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="सूर्यापुरा ग्राम पंचायत, बिहार का आधिकारिक ग्राम विकास पोर्टल। डिजिटल पंचायत, कृषि, शिक्षा, और डिजिटल सेवाओं की जानकारी।">
+  <meta name="keywords"
+    content="ग्राम विकास, पंचायत पोर्टल, सूर्यापुरा, बिहार पंचायत, डिजिटल ग्राम, कृषि योजना, शिक्षा, डिजिटल सेवा">
+  <meta name="author" content="ग्राम विकास पोर्टल टीम">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container">
+      <div class="logo-area">
+        <img class="site-lgoo" src="assets/logo.png" alt="site logo" width="48" height="48">
+        <span class="logo-text">ग्राम विकास पोर्टल</span>
+      </div>
+
+      <nav>
+        <ul class="nav-menu">
+          <li class="nav-item active"><a href="#services"><i class="fa-solid fa-graduation-cap"
+                style="margin-right: 6px; font-size: 14px;"></i> शिक्षा</a></li>
+          <li class="nav-item"><a href="#services"><i class="fa-solid fa-seedling"
+                style="margin-right: 6px; font-size: 14px;"></i> कृषि</a></li>
+          <li class="nav-item"><a href="#services"><i class="fa-solid fa-road"
+                style="margin-right: 6px; font-size: 14px;"></i> बुनियादी ढांचा</a></li>
+          <li class="nav-item"><a href="#services"><i class="fa-solid fa-laptop"
+                style="margin-right: 6px; font-size: 14px;"></i> डिजिटल सेवाएं</a></li>
+        </ul>
+        <div class="mobile-lang-selector">
+          <i class="fa-solid fa-globe"></i>
+          <span>ENGLISH</span>
+        </div>
+      </nav>
+
+      <div class="header-utils">
+        <div class="lang-selector">
+          <i class="fa-solid fa-globe"></i>
+          <span>ENGLISH</span>
+        </div>
+        <button class="icon-btn" id="notif-btn" title="सूचनाएं">
+          <i class="fa-regular fa-bell"></i>
+          <span class="notification-badge"></span>
+        </button>
+        <button class="icon-btn" id="profile-btn" title="प्रोफाइल">
+          <i class="fa-regular fa-user"></i>
+        </button>
+        <button class="hamburger-btn" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-text-col">
+          <span class="hero-badge">सूर्यापुरा विकास अभियान</span>
+          <h1 class="hero-title">विकसित गाँव,<br>समृद्ध किसान,<br>सशक्त भारत</h1>
+          <p class="hero-description">सत्यनिष्ठा और तकनीक के संगम से सूर्यापुरा ग्राम पंचायत को एक डिजिटल और आदर्श ग्राम
+            बनाने की दिशा में हमारी अटूट पहल।</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('connect')">
+              पंचायत से जुड़ें <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="btn btn-secondary" onclick="scrollToSection('services')">
+              योजनाएं देखें
+            </button>
+          </div>
+        </div>
+        <div class="hero-image-col">
+          <div class="hero-image-wrapper">
+            <img class="hero-image" src="assets/hero_village.png" alt="विकसित और डिजिटल गाँव सूर्यापुरा">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Dashboard Section -->
+  <main class="container">
+    <div class="dashboard-grid">
+
+      <!-- Sidebar (Left Column) -->
+      <aside class="sidebar-col">
+        <!-- Quick Links Card -->
+        <div class="sidebar-card">
+          <div class="sidebar-title-wrapper">
+            <h2 class="sidebar-title">
+              <i class="fa-solid fa-bars-staggered" style="color: var(--primary);"></i>
+              त्वरित लिंक
+            </h2>
+            <span class="sidebar-subtitle">सूर्यापुरा ग्राम पंचायत</span>
+          </div>
+          <ul class="sidebar-menu">
+            <li class="sidebar-menu-item active" id="link-info">
+              <a href="#news"><i class="fa-regular fa-message"></i> पंचायत सूचना</a>
+            </li>
+            <li class="sidebar-menu-item" id="link-weather">
+              <a href="#weather-widget"><i class="fa-regular fa-sun"></i> मौसम</a>
+            </li>
+            <li class="sidebar-menu-item" id="link-crop">
+              <a href="#services"><i class="fa-solid fa-leaf"></i> फसल अलर्ट</a>
+            </li>
+            <li class="sidebar-menu-item" id="link-market">
+              <a href="#services"><i class="fa-solid fa-chart-line"></i> बाजार भाव</a>
+            </li>
+            <li class="sidebar-menu-item" id="link-helpline">
+              <a href="#footer"><i class="fa-solid fa-phone-volume"></i> हेल्पलाइन</a>
+            </li>
+          </ul>
+          <div class="sidebar-btn-wrapper">
+            <a href="#news" class="btn-sidebar-outline">सभी सूचनाएं देखें</a>
+          </div>
+        </div>
+
+        <!-- Weather Widget Card -->
+        <div class="weather-card" id="weather-widget">
+          <div class="weather-header">
+            <span class="weather-title">आज का मौसम</span>
+            <i class="fa-solid fa-sun weather-icon-sun"></i>
+          </div>
+          <div class="weather-temp" id="temp-val">32°C</div>
+          <div class="weather-loc">SURYAPURA, BIHAR</div>
+        </div>
+      </aside>
+
+      <!-- Main Content (Right Column) -->
+      <div class="main-content-col">
+
+        <!-- Section: Key Services -->
+        <section id="services">
+          <div class="section-title-wrapper">
+            <h2 class="section-title">प्रमुख सेवाएं</h2>
+          </div>
+          <div class="services-grid">
+            <!-- Card 1: Krishi -->
+            <div class="service-card krishi">
+              <img class="service-bg" src="assets/krishi.png" alt="कृषि">
+              <div class="service-content">
+                <h3 class="service-name">कृषि (Krishi)</h3>
+                <p class="service-desc">मिट्टी परीक्षण, बीज वितरण और आधुनिक खेती की तकनीक।</p>
+                <a href="#connect" class="service-link">अधिक जानकारी <i class="fa-solid fa-angle-right"></i></a>
+              </div>
+            </div>
+            <!-- Card 2: Shiksha -->
+            <div class="service-card shiksha">
+              <img class="service-bg" src="assets/shiksha.png" alt="शिक्षा">
+              <div class="service-content">
+                <h3 class="service-name">शिक्षा (Shiksha)</h3>
+                <p class="service-desc">स्मार्ट क्लासेस, छात्रवृत्ति योजनाएं और कौशल विकास केंद्र।</p>
+                <a href="#connect" class="service-link">नामांकन विवरण <i class="fa-solid fa-angle-right"></i></a>
+              </div>
+            </div>
+            <!-- Card 3: Infra -->
+            <div class="service-card infra">
+              <img class="service-bg" src="assets/infrastructure.png" alt="बुनियादी ढांचा">
+              <div class="service-content">
+                <h3 class="service-name">बुनियादी ढांचा (Sarak & Bijli)</h3>
+                <p class="service-desc">पक्की सड़कें, सौर ऊर्जा और जल जीवन मिशन की प्रगति।</p>
+                <a href="#connect" class="service-link">प्रगति रिपोर्ट <i class="fa-solid fa-angle-right"></i></a>
+              </div>
+            </div>
+            <!-- Card 4: Digital Seva -->
+            <div class="service-card digital">
+              <img class="service-bg" src="assets/digital_seva.png" alt="डिजिटल सेवाएं">
+              <div class="service-content">
+                <h3 class="service-name">डिजिटल सेवाएं (Digital Seva)</h3>
+                <p class="service-desc">आय, जाति प्रमाण पत्र और ऑनलाइन आवेदन की सुविधा।</p>
+                <a href="#connect" class="service-link">अभी आवेदन करें <i class="fa-solid fa-angle-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: News & Updates -->
+        <section id="news">
+          <div class="section-title-wrapper">
+            <h2 class="section-title">नवीनतम समाचार एवं अपडेट</h2>
+            <a href="#news" class="section-subtitle-link">सभी पढ़ें</a>
+          </div>
+
+          <!-- Primary News row -->
+          <div class="news-row">
+            <!-- Big News Card -->
+            <div class="news-card-main">
+              <div>
+                <span class="badge-update">PANCHAYAT UPDATE</span>
+                <h3 class="news-main-title">ग्राम सभा की बैठक: आगामी बुधवार सुबह 10 बजे</h3>
+                <p class="news-main-desc">विकास योजनाओं की समीक्षा और नए प्रस्तावों पर चर्चा के लिए सभी ग्रामवासियों की
+                  उपस्थिति अनिवार्य है।</p>
+              </div>
+              <div class="news-main-date">
+                <i class="fa-regular fa-calendar"></i>
+                <span>15 OCT, 2023</span>
+              </div>
+            </div>
+            <!-- Urgent Deadline Card -->
+            <div class="news-card-urgent">
+              <div>
+                <span class="badge-urgent">URGENT DEADLINE</span>
+                <h3 class="news-urgent-title">किसान सम्मान निधि ई-केवाईसी</h3>
+                <p class="news-urgent-desc">सभी पात्र किसान अपनी ई-केवाईसी 30 अक्टूबर तक अनिवार्य रूप से पूर्ण करा लें।
+                </p>
+              </div>
+              <button class="btn-urgent" onclick="alert('ई-केवाईसी पोर्टल पर रीडायरेक्ट किया जा रहा है...')">विवरण
+                देखें</button>
+            </div>
+          </div>
+
+          <!-- Secondary alert info list -->
+          <div class="info-row">
+            <!-- Card 1 -->
+            <div class="info-card">
+              <div>
+                <h4 class="info-title">प्रधानमंत्री आवास योजना</h4>
+                <p class="info-desc">नई सूची जारी हो गई है। अपना नाम चेक करने के लिए यहाँ क्लिक करें।</p>
+              </div>
+              <div class="info-footer">
+                <span class="info-status">STATUS: PUBLISHED</span>
+                <i class="fa-solid fa-arrow-up-right-from-square info-icon"></i>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="info-card">
+              <div>
+                <h4 class="info-title">स्वच्छ भारत अभियान</h4>
+                <p class="info-desc">गाँव के कचरा प्रबंधन केंद्र का उद्घाटन समारोह।</p>
+              </div>
+              <div class="info-footer">
+                <span class="info-status" style="color: #2e7d32;">STATUS: EVENT</span>
+                <i class="fa-regular fa-calendar-check info-icon" style="color: #2e7d32;"></i>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="info-card">
+              <div>
+                <h4 class="info-title">डिजिटल साक्षरता कैंप</h4>
+                <p class="info-desc">बुजुर्गों के लिए विशेष स्मार्टफोन ट्रेनिंग वर्कशॉप।</p>
+              </div>
+              <div class="info-footer">
+                <span class="info-status" style="color: #d84315;">STATUS: ACTIVE</span>
+                <i class="fa-solid fa-book-open info-icon" style="color: #d84315;"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section: Connect (OTP Input form) -->
+        <section class="connect-section" id="connect">
+          <div class="connect-content">
+            <h2 class="connect-title">अपनी पंचायत से जुड़ें</h2>
+            <p class="connect-desc">अपनी शिकायतें दर्ज करें, सुझाव दें या विकास कार्यों में अपना योगदान सुनिश्चित करें।
+            </p>
+
+            <form class="connect-form" id="otp-form" onsubmit="handleOTPSubmit(event)">
+              <div class="form-group">
+                <label class="form-label" for="phone">मोबाइल नंबर</label>
+                <div class="form-row">
+                  <input class="input-mobile" type="tel" id="phone" placeholder="+91 00000 00000" pattern="[0-9]{10}"
+                    required>
+                  <button class="btn-otp" type="submit" id="otp-submit-btn">
+                    <span>ओटीपी प्राप्त करें</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+              <div id="otp-status-msg" style="font-size: 14px; font-weight: 500; display: none;"></div>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Column 1: Brand -->
+        <div class="footer-brand-col">
+          <h3 class="footer-logo-title">ग्राम विकास पोर्टल</h3>
+          <p class="footer-desc">सूर्यापुरा ग्राम पंचायत, बिहार। पंचायत का डिजिटल दर्पण। विकास और तकनीक के सामंजस्य से
+            हम हर नागरिक तक सुविधाओं को सुलभ बना रहे हैं।</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-btn" title="वेबसाइट"><i class="fa-solid fa-earth-asia"></i></a>
+            <a href="#" class="footer-social-btn" title="साझा करें"><i class="fa-solid fa-share-nodes"></i></a>
+            <a href="mailto:contact@suryapurapanchayat.in" class="footer-social-btn" title="ईमेल"><i
+                class="fa-regular fa-envelope"></i></a>
+          </div>
+        </div>
+        <!-- Column 2: Government Links -->
+        <div>
+          <h4 class="footer-col-title">सरकारी लिंक</h4>
+          <ul class="footer-links">
+            <li><a href="https://state.bihar.gov.in" target="_blank" rel="noopener">बिहार सरकार पोर्टल</a></li>
+            <li><a href="https://nrega.nic.in" target="_blank" rel="noopener">मनरेगा (MGNREGA)</a></li>
+            <li><a href="https://www.digitalindia.gov.in" target="_blank" rel="noopener">डिजिटल इंडिया</a></li>
+          </ul>
+        </div>
+        <!-- Column 3: Help links -->
+        <div>
+          <h4 class="footer-col-title">सहायता</h4>
+          <ul class="footer-links">
+            <li><a href="#connect">संपर्क करें</a></li>
+            <li><a href="#connect">शिकायत निवारण</a></li>
+            <li><a href="#services">अक्सर पूछे जाने वाले प्रश्न</a></li>
+          </ul>
+        </div>
+        <!-- Column 4: Policy links -->
+        <div>
+          <h4 class="footer-col-title">नीति</h4>
+          <ul class="footer-links">
+            <li><a href="#">गोपनीयता नीति</a></li>
+            <li><a href="#">नियम और शर्तें</a></li>
+            <li><a href="#">साइट मैप</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          © 2026 ग्राम विकास पोर्टल, सूर्यापुरा। सर्वाधिकार सुरक्षित।
+        </div>
+        <div class="footer-bottom-right">
+          <span>V 1.0.4</span>
+          <span>|</span>
+          <span>Designed with Digital Empowerment</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
